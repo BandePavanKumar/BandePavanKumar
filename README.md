@@ -31,7 +31,7 @@ Connect With Me
 - GitHub: https://github.com/BandePavanKumar
 - LinkedIn: https://www.linkedin.com/in/pavan-kumar-38a63a419?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
-⭐ Thanks for visiting my profile!# Hi there 👋
+⭐ Thanks for visiting my profile!
 
 <!--
 **BandePavanKumar/BandePavanKumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
