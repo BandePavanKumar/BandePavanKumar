@@ -4,8 +4,8 @@ About Me
 
 - 🎓 B.Tech Student
 - 💻 Passionate about Software Development
-- 🌱 Currently learning Python, Data Structures & Algorithms, and AWS
-- 🚀 Interested in Web Development and DevOps
+- 🌱 Currently learning Python, Data Structures & Algorithms
+- 🚀 Interested in Web Development 
 - 🎯 Preparing for Software Engineering placements
 
 Technical Skills
